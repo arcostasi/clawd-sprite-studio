@@ -1,0 +1,108 @@
+<!doctype html>
+<html lang="pt" dir="ltr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Clawd Sprite Studio: build and export a transparent pixel-art mascot sticker.">
+  <title>Clawd Sprite Studio</title>
+  <link rel="icon" href="data:,">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div class="studio" id="app">
+    <header class="studio__header">
+      <div class="studio__intro">
+        <p class="studio__eyebrow" data-i18n="eyebrow"></p>
+        <h1 class="studio__title">Clawd Sprite Studio</h1>
+        <p class="studio__subtitle" data-i18n="subtitle"></p>
+      </div>
+
+      <nav class="language-switcher" aria-label="Language">
+        <div class="language-switcher__list" id="language-list"></div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="hero" aria-labelledby="hero-title">
+        <div class="hero__shell">
+          <div class="hero__stage" data-stage>
+            <canvas
+              class="hero__canvas"
+              id="hero-canvas"
+              data-kind="hero"
+              width="384"
+              height="384"
+              role="img"
+              aria-label="Clawd preview"
+            ></canvas>
+          </div>
+
+          <div class="hero__panel">
+            <div>
+              <h2 class="hero__eyebrow" id="hero-title" data-i18n="yourClawd"></h2>
+              <p class="hero__summary" id="hero-summary"></p>
+            </div>
+
+            <hr class="hero__rule">
+
+            <dl class="hero__details">
+              <div class="hero__detail">
+                <dt data-i18n="animation"></dt>
+                <dd id="animation-label"></dd>
+              </div>
+              <div class="hero__detail">
+                <dt data-i18n="expression"></dt>
+                <dd id="expression-label"></dd>
+              </div>
+              <div class="hero__detail">
+                <dt data-i18n="outfit"></dt>
+                <dd id="outfit-label"></dd>
+              </div>
+            </dl>
+
+            <button class="button button--primary" id="save-png" type="button"></button>
+            <p class="sr-only" id="app-status" role="status" aria-live="polite"></p>
+          </div>
+        </div>
+      </section>
+
+      <section class="picker" aria-labelledby="animations-title">
+        <div class="section-heading">
+          <span class="section-heading__index">01</span>
+          <h2 class="section-heading__title" id="animations-title" data-i18n="sec1"></h2>
+        </div>
+        <div class="picker__grid picker__grid--animations" id="anim-grid"></div>
+      </section>
+
+      <section class="picker" aria-labelledby="themes-title">
+        <div class="section-heading">
+          <span class="section-heading__index">02</span>
+          <h2 class="section-heading__title" id="themes-title" data-i18n="sec2"></h2>
+        </div>
+        <div class="picker__grid picker__grid--themes" id="theme-grid"></div>
+      </section>
+
+      <section class="picker" aria-labelledby="expressions-title">
+        <div class="section-heading">
+          <span class="section-heading__index">03</span>
+          <h2 class="section-heading__title" id="expressions-title" data-i18n="sec3"></h2>
+        </div>
+        <div class="picker__grid picker__grid--expressions" id="expr-grid"></div>
+      </section>
+    </main>
+
+    <footer class="studio__footer" data-i18n="footer"></footer>
+  </div>
+
+  <script>
+    const appScript = document.createElement('script');
+    if (window.location.protocol === 'file:') {
+      appScript.src = 'js/offline.js';
+    } else {
+      appScript.type = 'module';
+      appScript.src = 'js/main.js';
+    }
+    document.currentScript.after(appScript);
+  </script>
+</body>
+</html>

@@ -1,0 +1,127 @@
+export const LANGS = [
+  { code: 'en', name: 'English' },
+  { code: 'zh', name: '\u4e2d\u6587' },
+  { code: 'hi', name: '\u0939\u093f\u0928\u094d\u0926\u0940' },
+  { code: 'es', name: 'Espa\u00f1ol' },
+  { code: 'fr', name: 'Fran\u00e7ais' },
+  { code: 'ar', name: '\u0627\u0644\u0639\u0631\u0628\u064a\u0629' },
+  { code: 'pt', name: 'Portugu\u00eas' },
+  { code: 'ru', name: '\u0420\u0443\u0441\u0441\u043a\u0438\u0439' },
+];
+
+export const TR = {
+  en: {
+    eyebrow: 'Anthropic mascot',
+    subtitle: 'Build your Clawd: pick an animation, an expression, and an outfit, then save it as a transparent sticker to use in chat.',
+    yourClawd: 'Your Clawd', clawdClassic: 'Classic Clawd', clawdWord: 'Clawd',
+    animation: 'Animation', expression: 'Expression', outfit: 'Outfit',
+    savePng: 'Save PNG (sticker)', sec1: 'Animations', sec2: 'Outfits', sec3: 'Expressions & stickers',
+    footer: 'Click the cards to build your Clawd on the stage. Every exported sticker has a transparent background, ready to paste in chat.',
+    exportError: 'Could not export PNG. The canvas is unavailable or blocked by the browser.',
+    anim: ['Idle', 'Walking', 'Waving', 'Sleeping', 'Celebrating'],
+    theme: ['Classic', 'Chef', 'Astronaut', 'Programmer', 'Ninja', 'Detective', 'Pirate', 'Scientist'],
+    expr: ['Happy', 'Laughing', 'In love', 'Wink', 'Cool', 'Surprised', 'Sleepy', 'Angry', 'Sad'],
+  },
+  pt: {
+    eyebrow: 'Mascote da Anthropic',
+    subtitle: 'Monte o seu Clawd: escolha uma anima\u00e7\u00e3o, uma express\u00e3o e um figurino, e salve como sticker transparente para usar no chat.',
+    yourClawd: 'Seu Clawd', clawdClassic: 'Clawd Cl\u00e1ssico', clawdWord: 'Clawd',
+    animation: 'Anima\u00e7\u00e3o', expression: 'Express\u00e3o', outfit: 'Figurino',
+    savePng: 'Salvar PNG (sticker)', sec1: 'Anima\u00e7\u00f5es', sec2: 'Figurinos', sec3: 'Express\u00f5es & stickers',
+    footer: 'Clique nos cart\u00f5es para montar seu Clawd no palco. Cada sticker exportado tem fundo transparente, pronto para colar no chat.',
+    exportError: 'N\u00e3o foi poss\u00edvel exportar o PNG. O canvas est\u00e1 indispon\u00edvel ou bloqueado pelo navegador.',
+    anim: ['Parado', 'Andando', 'Acenando', 'Dormindo', 'Comemorando'],
+    theme: ['Cl\u00e1ssico', 'Chef', 'Astronauta', 'Programador', 'Ninja', 'Detetive', 'Pirata', 'Cientista'],
+    expr: ['Feliz', 'Risada', 'Apaixonado', 'Piscadinha', 'Estiloso', 'Surpreso', 'Sonolento', 'Bravo', 'Triste'],
+  },
+  es: {
+    eyebrow: 'Mascota de Anthropic',
+    subtitle: 'Crea tu Clawd: elige una animaci\u00f3n, una expresi\u00f3n y un atuendo, y gu\u00e1rdalo como un sticker transparente para usar en el chat.',
+    yourClawd: 'Tu Clawd', clawdClassic: 'Clawd Cl\u00e1sico', clawdWord: 'Clawd',
+    animation: 'Animaci\u00f3n', expression: 'Expresi\u00f3n', outfit: 'Atuendo',
+    savePng: 'Guardar PNG (sticker)', sec1: 'Animaciones', sec2: 'Atuendos', sec3: 'Expresiones y stickers',
+    footer: 'Haz clic en las tarjetas para crear tu Clawd en el escenario. Cada sticker exportado tiene fondo transparente, listo para pegar en el chat.',
+    exportError: 'No se pudo exportar el PNG. El canvas no est\u00e1 disponible o el navegador lo bloque\u00f3.',
+    anim: ['Quieto', 'Caminando', 'Saludando', 'Durmiendo', 'Celebrando'],
+    theme: ['Cl\u00e1sico', 'Chef', 'Astronauta', 'Programador', 'Ninja', 'Detective', 'Pirata', 'Cient\u00edfico'],
+    expr: ['Feliz', 'Risa', 'Enamorado', 'Gui\u00f1o', 'Genial', 'Sorprendido', 'So\u00f1oliento', 'Enojado', 'Triste'],
+  },
+  zh: {
+    eyebrow: 'Anthropic \u5409\u7965\u7269',
+    subtitle: '\u6253\u9020\u4f60\u7684 Clawd\uff1a\u9009\u62e9\u4e00\u4e2a\u52a8\u753b\u3001\u4e00\u4e2a\u8868\u60c5\u548c\u4e00\u5957\u670d\u88c5\uff0c\u7136\u540e\u4fdd\u5b58\u4e3a\u900f\u660e\u8d34\u7eb8\u5728\u804a\u5929\u4e2d\u4f7f\u7528\u3002',
+    yourClawd: '\u4f60\u7684 Clawd', clawdClassic: '\u7ecf\u5178 Clawd', clawdWord: 'Clawd',
+    animation: '\u52a8\u753b', expression: '\u8868\u60c5', outfit: '\u670d\u88c5',
+    savePng: '\u4fdd\u5b58 PNG\uff08\u8d34\u7eb8\uff09', sec1: '\u52a8\u753b', sec2: '\u670d\u88c5', sec3: '\u8868\u60c5\u548c\u8d34\u7eb8',
+    footer: '\u70b9\u51fb\u5361\u7247\u5728\u821e\u53f0\u4e0a\u6253\u9020\u4f60\u7684 Clawd\u3002\u6bcf\u4e2a\u5bfc\u51fa\u7684\u8d34\u7eb8\u90fd\u6709\u900f\u660e\u80cc\u666f\uff0c\u53ef\u76f4\u63a5\u7c98\u8d34\u5230\u804a\u5929\u4e2d\u3002',
+    exportError: '\u65e0\u6cd5\u5bfc\u51fa PNG\u3002Canvas \u4e0d\u53ef\u7528\u6216\u88ab\u6d4f\u89c8\u5668\u963b\u6b62\u3002',
+    anim: ['\u5f85\u673a', '\u884c\u8d70', '\u6325\u624b', '\u7761\u89c9', '\u5e86\u795d'],
+    theme: ['\u7ecf\u5178', '\u53a8\u5e08', '\u5b87\u822a\u5458', '\u7a0b\u5e8f\u5458', '\u5fcd\u8005', '\u4fa6\u63a2', '\u6d77\u76d7', '\u79d1\u5b66\u5bb6'],
+    expr: ['\u5f00\u5fc3', '\u5927\u7b11', '\u7231\u5fc3', '\u7728\u773c', '\u9177', '\u60ca\u8bb6', '\u56f0\u5021', '\u751f\u6c14', '\u4f24\u5fc3'],
+  },
+  hi: {
+    eyebrow: 'Anthropic \u0936\u0941\u092d\u0902\u0915\u0930',
+    subtitle: '\u0905\u092a\u0928\u093e Clawd \u092c\u0928\u093e\u090f\u0901: \u090f\u0915 \u090f\u0928\u093f\u092e\u0947\u0936\u0928, \u090f\u0915 \u092d\u093e\u0935 \u0914\u0930 \u090f\u0915 \u092a\u094b\u0936\u093e\u0915 \u091a\u0941\u0928\u0947\u0902, \u092b\u093f\u0930 \u0907\u0938\u0947 \u091a\u0948\u091f \u092e\u0947\u0902 \u0909\u092a\u092f\u094b\u0917 \u0915\u0947 \u0932\u093f\u090f \u092a\u093e\u0930\u0926\u0930\u094d\u0936\u0940 \u0938\u094d\u091f\u093f\u0915\u0930 \u0915\u0947 \u0930\u0942\u092a \u092e\u0947\u0902 \u0938\u0939\u0947\u091c\u0947\u0902\u0964',
+    yourClawd: '\u0906\u092a\u0915\u093e Clawd', clawdClassic: '\u0915\u094d\u0932\u093e\u0938\u093f\u0915 Clawd', clawdWord: 'Clawd',
+    animation: '\u090f\u0928\u093f\u092e\u0947\u0936\u0928', expression: '\u092d\u093e\u0935', outfit: '\u092a\u094b\u0936\u093e\u0915',
+    savePng: 'PNG \u0938\u0939\u0947\u091c\u0947\u0902 (\u0938\u094d\u091f\u093f\u0915\u0930)', sec1: '\u090f\u0928\u093f\u092e\u0947\u0936\u0928', sec2: '\u092a\u094b\u0936\u093e\u0915\u0947\u0902', sec3: '\u092d\u093e\u0935 \u0914\u0930 \u0938\u094d\u091f\u093f\u0915\u0930',
+    footer: '\u0938\u094d\u091f\u0947\u091c \u092a\u0930 \u0905\u092a\u0928\u093e Clawd \u092c\u0928\u093e\u0928\u0947 \u0915\u0947 \u0932\u093f\u090f \u0915\u093e\u0930\u094d\u0921 \u092a\u0930 \u0915\u094d\u0932\u093f\u0915 \u0915\u0930\u0947\u0902\u0964 \u0939\u0930 \u0928\u093f\u0930\u094d\u092f\u093e\u0924 \u0915\u093f\u092f\u093e \u0917\u092f\u093e \u0938\u094d\u091f\u093f\u0915\u0930 \u092a\u093e\u0930\u0926\u0930\u094d\u0936\u0940 \u092a\u0943\u0937\u094d\u0920\u092d\u0942\u092e\u093f \u0935\u093e\u0932\u093e \u0939\u094b\u0924\u093e \u0939\u0948\u0964',
+    exportError: 'PNG \u0928\u093f\u0930\u094d\u092f\u093e\u0924 \u0928\u0939\u0940\u0902 \u0939\u094b \u0938\u0915\u093e\u0964 Canvas \u0909\u092a\u0932\u092c\u094d\u0927 \u0928\u0939\u0940\u0902 \u0939\u0948 \u092f\u093e \u092c\u094d\u0930\u093e\u0909\u091c\u093c\u0930 \u0928\u0947 \u0930\u094b\u0915 \u0926\u093f\u092f\u093e\u0964',
+    anim: ['\u0938\u094d\u0925\u093f\u0930', '\u091a\u0932\u0928\u093e', '\u0939\u093e\u0925 \u0939\u093f\u0932\u093e\u0928\u093e', '\u0938\u094b\u0928\u093e', '\u091c\u0936\u094d\u0928'],
+    theme: ['\u0915\u094d\u0932\u093e\u0938\u093f\u0915', '\u0936\u0947\u092b', '\u0905\u0902\u0924\u0930\u093f\u0915\u094d\u0937 \u092f\u093e\u0924\u094d\u0930\u0940', '\u092a\u094d\u0930\u094b\u0917\u094d\u0930\u093e\u092e\u0930', '\u0928\u093f\u0902\u091c\u093e', '\u091c\u093e\u0938\u0942\u0938', '\u0938\u092e\u0941\u0926\u094d\u0930\u0940 \u0921\u093e\u0915\u0942', '\u0935\u0948\u091c\u094d\u091e\u093e\u0928\u093f\u0915'],
+    expr: ['\u0916\u0941\u0936', '\u0939\u0901\u0938\u0940', '\u092a\u094d\u092f\u093e\u0930', '\u092a\u0932\u0915', '\u0938\u094d\u091f\u093e\u0907\u0932\u093f\u0936', '\u0939\u0948\u0930\u093e\u0928', '\u0928\u0940\u0902\u0926', '\u0917\u0941\u0938\u094d\u0938\u093e', '\u0909\u0926\u093e\u0938'],
+  },
+  fr: {
+    eyebrow: "Mascotte d'Anthropic",
+    subtitle: 'Composez votre Clawd : choisissez une animation, une expression et une tenue, puis enregistrez-le comme autocollant transparent \u00e0 utiliser dans le chat.',
+    yourClawd: 'Votre Clawd', clawdClassic: 'Clawd Classique', clawdWord: 'Clawd',
+    animation: 'Animation', expression: 'Expression', outfit: 'Tenue',
+    savePng: 'Enregistrer le PNG (sticker)', sec1: 'Animations', sec2: 'Tenues', sec3: 'Expressions et stickers',
+    footer: 'Cliquez sur les cartes pour composer votre Clawd sur la sc\u00e8ne. Chaque autocollant export\u00e9 a un fond transparent, pr\u00eat \u00e0 coller dans le chat.',
+    exportError: "Impossible d'exporter le PNG. Le canvas est indisponible ou bloqu\u00e9 par le navigateur.",
+    anim: ['Immobile', 'Marche', 'Salut', 'Dodo', 'F\u00eate'],
+    theme: ['Classique', 'Chef', 'Astronaute', 'Programmeur', 'Ninja', 'D\u00e9tective', 'Pirate', 'Scientifique'],
+    expr: ['Heureux', 'Rire', 'Amoureux', "Clin d'\u0153il", 'Cool', 'Surpris', 'Endormi', 'F\u00e2ch\u00e9', 'Triste'],
+  },
+  ar: {
+    eyebrow: 'Anthropic \u062a\u0645\u064a\u0645\u0629',
+    subtitle: '\u0635\u0645\u0651\u0645 Clawd \u0627\u0644\u062e\u0627\u0635 \u0628\u0643: \u0627\u062e\u062a\u0631 \u062d\u0631\u0643\u0629 \u0648\u062a\u0639\u0628\u064a\u0631\u064b\u0627 \u0648\u0632\u064a\u064b\u0651\u0627\u060c \u062b\u0645 \u0627\u062d\u0641\u0638\u0647 \u0643\u0645\u0644\u0635\u0642 \u0634\u0641\u0627\u0641 \u0644\u0627\u0633\u062a\u062e\u062f\u0627\u0645\u0647 \u0641\u064a \u0627\u0644\u062f\u0631\u062f\u0634\u0629.',
+    yourClawd: 'Clawd \u0627\u0644\u062e\u0627\u0635 \u0628\u0643', clawdClassic: 'Clawd \u0627\u0644\u0643\u0644\u0627\u0633\u064a\u0643\u064a', clawdWord: 'Clawd',
+    animation: '\u0627\u0644\u062d\u0631\u0643\u0629', expression: '\u0627\u0644\u062a\u0639\u0628\u064a\u0631', outfit: '\u0627\u0644\u0632\u064a',
+    savePng: '\u062d\u0641\u0638 PNG (\u0645\u0644\u0635\u0642)', sec1: '\u0627\u0644\u062d\u0631\u0643\u0627\u062a', sec2: '\u0627\u0644\u0623\u0632\u064a\u0627\u0621', sec3: '\u0627\u0644\u062a\u0639\u0628\u064a\u0631\u0627\u062a \u0648\u0627\u0644\u0645\u0644\u0635\u0642\u0627\u062a',
+    footer: '\u0627\u0646\u0642\u0631 \u0639\u0644\u0649 \u0627\u0644\u0628\u0637\u0627\u0642\u0627\u062a \u0644\u062a\u0635\u0645\u064a\u0645 Clawd \u0639\u0644\u0649 \u0627\u0644\u0645\u0646\u0635\u0629. \u0643\u0644 \u0645\u0644\u0635\u0642 \u0645\u064f\u0635\u062f\u0651\u0631 \u0644\u0647 \u062e\u0644\u0641\u064a\u0629 \u0634\u0641\u0627\u0641\u0629\u060c \u062c\u0627\u0647\u0632 \u0644\u0644\u0635\u0642 \u0641\u064a \u0627\u0644\u062f\u0631\u062f\u0634\u0629.',
+    exportError: '\u062a\u0639\u0630\u0651\u0631 \u062a\u0635\u062f\u064a\u0631 PNG. Canvas \u063a\u064a\u0631 \u0645\u062a\u0627\u062d \u0623\u0648 \u0645\u062d\u0638\u0648\u0631 \u0645\u0646 \u0627\u0644\u0645\u062a\u0635\u0641\u062d.',
+    anim: ['\u062b\u0627\u0628\u062a', '\u064a\u0645\u0634\u064a', '\u064a\u0644\u0648\u0651\u062d', '\u0646\u0627\u0626\u0645', '\u064a\u062d\u062a\u0641\u0644'],
+    theme: ['\u0643\u0644\u0627\u0633\u064a\u0643\u064a', '\u0637\u0627\u0647\u064d', '\u0631\u0627\u0626\u062f \u0641\u0636\u0627\u0621', '\u0645\u0628\u0631\u0645\u062c', '\u0646\u064a\u0646\u062c\u0627', '\u0645\u062d\u0642\u0642', '\u0642\u0631\u0635\u0627\u0646', '\u0639\u0627\u0644\u0645'],
+    expr: ['\u0633\u0639\u064a\u062f', '\u064a\u0636\u062d\u0643', '\u0645\u063a\u0631\u0645', '\u063a\u0645\u0632\u0629', '\u0631\u0627\u0626\u0639', '\u0645\u062a\u0641\u0627\u062c\u0626', '\u0646\u0639\u0633\u0627\u0646', '\u063a\u0627\u0636\u0628', '\u062d\u0632\u064a\u0646'],
+  },
+  ru: {
+    eyebrow: '\u041c\u0430\u0441\u043a\u043e\u0442 Anthropic',
+    subtitle: '\u0421\u043e\u0437\u0434\u0430\u0439\u0442\u0435 \u0441\u0432\u043e\u0435\u0433\u043e Clawd: \u0432\u044b\u0431\u0435\u0440\u0438\u0442\u0435 \u0430\u043d\u0438\u043c\u0430\u0446\u0438\u044e, \u0432\u044b\u0440\u0430\u0436\u0435\u043d\u0438\u0435 \u0438 \u043d\u0430\u0440\u044f\u0434, \u0437\u0430\u0442\u0435\u043c \u0441\u043e\u0445\u0440\u0430\u043d\u0438\u0442\u0435 \u043a\u0430\u043a \u043f\u0440\u043e\u0437\u0440\u0430\u0447\u043d\u044b\u0439 \u0441\u0442\u0438\u043a\u0435\u0440 \u0434\u043b\u044f \u0447\u0430\u0442\u0430.',
+    yourClawd: '\u0412\u0430\u0448 Clawd', clawdClassic: '\u041a\u043b\u0430\u0441\u0441\u0438\u0447\u0435\u0441\u043a\u0438\u0439 Clawd', clawdWord: 'Clawd',
+    animation: '\u0410\u043d\u0438\u043c\u0430\u0446\u0438\u044f', expression: '\u0412\u044b\u0440\u0430\u0436\u0435\u043d\u0438\u0435', outfit: '\u041d\u0430\u0440\u044f\u0434',
+    savePng: '\u0421\u043e\u0445\u0440\u0430\u043d\u0438\u0442\u044c PNG (\u0441\u0442\u0438\u043a\u0435\u0440)', sec1: '\u0410\u043d\u0438\u043c\u0430\u0446\u0438\u0438', sec2: '\u041d\u0430\u0440\u044f\u0434\u044b', sec3: '\u0412\u044b\u0440\u0430\u0436\u0435\u043d\u0438\u044f \u0438 \u0441\u0442\u0438\u043a\u0435\u0440\u044b',
+    footer: '\u041d\u0430\u0436\u0438\u043c\u0430\u0439\u0442\u0435 \u043d\u0430 \u043a\u0430\u0440\u0442\u043e\u0447\u043a\u0438, \u0447\u0442\u043e\u0431\u044b \u0441\u043e\u0431\u0440\u0430\u0442\u044c \u0441\u0432\u043e\u0435\u0433\u043e Clawd \u043d\u0430 \u0441\u0446\u0435\u043d\u0435. \u0423 \u043a\u0430\u0436\u0434\u043e\u0433\u043e \u044d\u043a\u0441\u043f\u043e\u0440\u0442\u0438\u0440\u043e\u0432\u0430\u043d\u043d\u043e\u0433\u043e \u0441\u0442\u0438\u043a\u0435\u0440\u0430 \u043f\u0440\u043e\u0437\u0440\u0430\u0447\u043d\u044b\u0439 \u0444\u043e\u043d.',
+    exportError: '\u041d\u0435 \u0443\u0434\u0430\u043b\u043e\u0441\u044c \u044d\u043a\u0441\u043f\u043e\u0440\u0442\u0438\u0440\u043e\u0432\u0430\u0442\u044c PNG. Canvas \u043d\u0435\u0434\u043e\u0441\u0442\u0443\u043f\u0435\u043d \u0438\u043b\u0438 \u0437\u0430\u0431\u043b\u043e\u043a\u0438\u0440\u043e\u0432\u0430\u043d \u0431\u0440\u0430\u0443\u0437\u0435\u0440\u043e\u043c.',
+    anim: ['\u041f\u043e\u043a\u043e\u0439', '\u0425\u043e\u0434\u044c\u0431\u0430', '\u041f\u0440\u0438\u0432\u0435\u0442', '\u0421\u043e\u043d', '\u041f\u0440\u0430\u0437\u0434\u043d\u0438\u043a'],
+    theme: ['\u041a\u043b\u0430\u0441\u0441\u0438\u043a\u0430', '\u041f\u043e\u0432\u0430\u0440', '\u041a\u043e\u0441\u043c\u043e\u043d\u0430\u0432\u0442', '\u041f\u0440\u043e\u0433\u0440\u0430\u043c\u043c\u0438\u0441\u0442', '\u041d\u0438\u043d\u0434\u0437\u044f', '\u0414\u0435\u0442\u0435\u043a\u0442\u0438\u0432', '\u041f\u0438\u0440\u0430\u0442', '\u0423\u0447\u0451\u043d\u044b\u0439'],
+    expr: ['\u0420\u0430\u0434\u043e\u0441\u0442\u044c', '\u0421\u043c\u0435\u0445', '\u0412\u043b\u044e\u0431\u043b\u0451\u043d', '\u041f\u043e\u0434\u043c\u0438\u0433\u0438\u0432\u0430\u043d\u0438\u0435', '\u041a\u0440\u0443\u0442\u043e\u0439', '\u0423\u0434\u0438\u0432\u043b\u0435\u043d\u0438\u0435', '\u0421\u043e\u043d\u043d\u044b\u0439', '\u0417\u043b\u043e\u0439', '\u0413\u0440\u0443\u0441\u0442\u044c'],
+  },
+};
+
+export function getTranslation(lang) {
+  return TR[lang] || TR.pt;
+}
+
+export function getDirection(lang) {
+  return lang === 'ar' ? 'rtl' : 'ltr';
+}
+
+export function applyLocale(lang) {
+  document.documentElement.lang = lang;
+  document.documentElement.dir = getDirection(lang);
+}
+
+export function labelOf(names, labels, name) {
+  const index = names.indexOf(name);
+  return index >= 0 ? labels[index] || name : '';
+}
